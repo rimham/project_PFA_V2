@@ -1,0 +1,23 @@
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  border-top: 2px solid #ccc;
+}
+
+.stat-item {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1e4a5f;
+}
+
+.stat-description {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}

@@ -1,0 +1,20 @@
+<div class="blog-container">
+  <h1>Insights & Advice, You Can Trust</h1>
+  <p class="subtitle">Stay informed with expert tips, industry news, and practical guides to protect what matters most.</p>
+  
+  <div class="posts-grid">
+    <div class="post-card" *ngFor="let post of blogPosts">
+      <img [src]="post.image" [alt]="post.title" class="post-image">
+      <div class="post-content">
+        <h2>{{ post.title }}</h2>
+        <p>{{ post.description }}</p>
+        <div class="post-meta">
+          <img src="https://academy-of-capital.ru/upload/medialibrary/b17/lg2rktqo3ey2fx0u8gcp5l15crqic8u6.jpg" alt="{{ post.author }}" class="author-image">
+          <span>{{ post.author }} - {{ post.date }} - {{ post.readTime }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <button class="view-all">View All</button>
+</div>

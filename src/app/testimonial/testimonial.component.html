@@ -1,0 +1,17 @@
+<div class="testimonial-container">
+  <h2>Testimonials</h2>
+  <div class="testimonial-slider">
+    <button class="nav-btn prev" (click)="prevTestimonial()">&#10094;</button>
+    <div class="testimonial-content">
+      <p class="testimonial-text">{{ testimonials[currentIndex].text }}</p>
+      <div class="author-info">
+        <img [src]="testimonials[currentIndex].image" alt="{{ testimonials[currentIndex].author }}" class="author-image">
+        <div class="author-details">
+          <p class="author-name">{{ testimonials[currentIndex].author }}</p>
+          <p class="author-location">{{ testimonials[currentIndex].location }}</p>
+        </div>
+      </div>
+    </div>
+    <button class="nav-btn next" (click)="nextTestimonial()">&#10095;</button>
+  </div>
+</div>

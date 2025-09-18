@@ -1,0 +1,45 @@
+<div class="contact-container">
+  <h2>Need Help?</h2>
+  <h3>Let’s Get Started</h3>
+  <p>Contact us now and take the first step toward better coverage, lower premiums, and expert support.</p>
+
+ <form  (ngSubmit)="onSubmit()">
+    <div class="form-row">
+      <input type="text" formControlName="firstName" placeholder="First Name" />
+      <input type="text" formControlName="lastName" placeholder="Last Name" />
+    </div>
+
+    <div class="form-row">
+      <input type="email" formControlName="email" placeholder="Email Address" />
+      <input type="tel" formControlName="phone" placeholder="Phone Number" />
+    </div>
+
+    <div class="form-row">
+      <input type="text" formControlName="insuranceType" placeholder="Type of Insurance" />
+      <input type="date" formControlName="appointmentDate" />
+    </div>
+
+    <div class="form-row">
+      <label>
+        <input type="radio" formControlName="appointmentTime" value="daytime" />
+        Daytime
+      </label>
+      <label>
+        <input type="radio" formControlName="appointmentTime" value="weekend" />
+        Weekend
+      </label>
+    </div>
+
+    <textarea formControlName="message" placeholder="Your message..."></textarea>
+
+    <div class="form-row checkbox">
+      <label>
+        <input type="checkbox" formControlName="terms" />
+        I accept the terms
+      </label>
+    </div>
+
+    <button type="submit" [disabled]="!contactForm.valid">Submit</button>
+  </form>
+</div>
+

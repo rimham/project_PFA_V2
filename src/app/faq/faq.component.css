@@ -1,0 +1,58 @@
+.testimonial {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.quote {
+  font-style: italic;
+  max-width: 600px;
+  margin: auto;
+}
+
+.author {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 10px;
+}
+
+.title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.title span {
+  color: teal;
+  font-weight: bold;
+}
+
+.faq-list {
+  max-width: 700px;
+  margin: auto;
+}
+
+.faq-item {
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 15px;
+  font-weight: bold;
+  background: #f9f9f9;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 15px;
+  background: #fff;
+}

@@ -1,0 +1,83 @@
+.testimonial-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #666;
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.testimonial-slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonial-content {
+  padding: 20px;
+}
+
+.testimonial-text {
+  font-size: 1.1em;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.author-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.author-details {
+  text-align: left;
+}
+
+.author-name {
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.author-location {
+  font-size: 0.9em;
+  color: #666;
+  margin: 0;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  color: #888;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.nav-btn:hover {
+  color: #333;
+}
+
+.prev {
+  position: absolute;
+  left: 0;
+}
+
+.next {
+  position: absolute;
+  right: 0;
+}

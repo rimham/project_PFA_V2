@@ -1,0 +1,15 @@
+
+<h2 class="title">Your Questions, <span>Answered Clearly.</span></h2>
+
+<div class="faq-list">
+  <div class="faq-item" *ngFor="let faq of faqs; let i = index">
+    <button (click)="toggleFaq(i)" class="faq-question">
+      {{ faq.question }}
+      <span>{{ faq.open ? '-' : '+' }}</span>
+    </button>
+    <div class="faq-answer" *ngIf="faq.open">
+      <p>{{ faq.answer }}</p>
+    </div>
+  </div>
+</div>
+

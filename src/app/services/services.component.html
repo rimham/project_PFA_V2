@@ -1,0 +1,21 @@
+<section class="services-section">
+  <div class="services-header">
+    <h2 class="services-title">Our Services</h2>
+    <h3 class="services-subtitle">
+      Insurance & Advice,<br>
+      One place for all your coverage and financial needs –<br>
+      simplified, personalized, and stress-free.
+    </h3>
+    <h4 class="services-tagline">Built Around You</h4>
+    <button class="get-started-btn" routerLink="/get-started">Get Started</button>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card" *ngFor="let service of services">
+      <span class="service-icon">{{ service.icon }}</span>
+      <h5 class="service-title">{{ service.title }}</h5>
+      <p class="service-description">{{ service.description }}</p>
+      <span class="arrow">→</span>
+    </div>
+  </div>
+</section>
